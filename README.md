@@ -44,7 +44,7 @@ Working across frontend and backend technologies, with an emphasis on code quali
 
 **BACKEND**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,java,spring&theme=light" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,python&theme=light" />
 
 <br/>
 
@@ -59,16 +59,6 @@ Working across frontend and backend technologies, with an emphasis on code quali
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman&theme=light" />
 
 </div>
-
----
-
-## ୨୧ Currently learning
-
-| Technology | Focus |
-|:---|:---|
-| Python | Backend development and frameworks |
-| TypeScript | Advanced typing and application development |
-| AI Architecture | Intelligent systems and AI engineering |
 
 ---
 
@@ -103,10 +93,6 @@ Explore my repositories to see my projects, experiments and learning journey.
 ---
 
 <div align="center">
-
-## ୨୧ Let's connect!
-
-*Open to opportunities, collaborations and new connections.*
 
 <a href="mailto:monalisaoliveiraalves123@gmail.com">
 <img src="https://img.shields.io/badge/GET%20IN%20TOUCH-C76B8A?style=for-the-badge&logo=gmail&logoColor=white"/>
