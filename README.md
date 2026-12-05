@@ -4,9 +4,7 @@
 
 <br/>
 
-**୨୧ Hello, world! Welcome to my space ୨୧**
-
-*Code, creativity and a little bit of pink.*
+**୨୧ Hello ୨୧**
 
 <br/>
 
@@ -23,16 +21,14 @@
 
 ## ♡ About me
 
-Hi! I'm **Monalisa**, a Systems Analysis and Development student passionate about technology and software engineering.
+**Full Stack Developer** focused on building web applications, developing backend solutions, and creating clean, functional, and well-structured software.
 
-I'm a **Full Stack Developer** passionate about technology and software engineering. I work with both frontend and backend development, building practical projects and continuously improving my skills.
+Working across frontend and backend technologies, with an emphasis on code quality and continuous improvement.
 
- <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23C76B8A" width="16"/> Systems Analysis and Development student — UNIGRANDE. <br/>
- <img src="https://api.iconify.design/lucide/code-2.svg?color=%23C76B8A" width="16"/> Focused on Python and its frameworks. <br/>
- <img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23C76B8A" width="16"/> Interested in AI Engineering and intelligent systems. <br/>
- <img src="https://api.iconify.design/lucide/code-2.svg?color=%23C76B8A" width="16"/> Working with Node.js, TypeScript and React. <br/>
- <img src="https://api.iconify.design/lucide/blocks.svg?color=%23C76B8A" width="16"/> Interested in software architecture, APIs and database design. <br/>
- <img src="https://api.iconify.design/lucide/flower-2.svg?color=%23C76B8A" width="16"/> Always learning and turning ideas into code. <br/>
+<img src="https://api.iconify.design/lucide/code-2.svg?color=%23C76B8A" width="16"/> Full Stack Developer. <br/>
+<img src="https://api.iconify.design/lucide/server.svg?color=%23C76B8A" width="16"/> Building backend applications and REST APIs with Node.js and TypeScript. <br/>
+<img src="https://api.iconify.design/lucide/layout.svg?color=%23C76B8A" width="16"/> Developing responsive interfaces with React. <br/>
+<img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23C76B8A" width="16"/> Exploring Python, AI Engineering and intelligent systems. <br/>
 
 ---
 
