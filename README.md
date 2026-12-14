@@ -81,11 +81,9 @@ and projects that another developer can clone and run in minutes.
 
 <br/><br/>
 
-<sub>Currently adding to my toolkit</sub><br/>
-<img src="https://img.shields.io/badge/Automated%20Testing-F4B6C2?style=flat-square&labelColor=242424"/>
-<img src="https://img.shields.io/badge/Docker-F4B6C2?style=flat-square&logo=docker&logoColor=white&labelColor=242424"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-F4B6C2?style=flat-square&logo=githubactions&logoColor=white&labelColor=242424"/>
-
+**CURRENTLY LEARNING**<br/>
+<img src="https://skillicons.dev/icons?i=jest,docker,githubactions&theme=light"/><br/>
+<sub>Automated testing · Containers · CI/CD</sub>
 </div>
 
 <br/>
