@@ -8,9 +8,9 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/[seu-usuario]">
+<!--<a href="https://www.linkedin.com/in/[seu-usuario]">
 <img src="https://img.shields.io/badge/LinkedIn-C76B8A?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+</a> --->
 <a href="mailto:monalisaoliveiraalves123@gmail.com">
 <img src="https://img.shields.io/badge/Email-C76B8A?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
