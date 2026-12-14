@@ -1,17 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EAD1DC,35:F4B6C2,70:D98BA5,100:B76E86&height=230&section=header&text=Monalisa%20Alves&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%9C%A7&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4B6C2,100:B76E86&height=120&section=header&text=Monalisa%20Alves&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=Full%20Stack%20Developer&descSize=15&descAlignY=68" width="100%"/>
 
-<br/>
+**Node.js · TypeScript · React · PostgreSQL**
 
-**୨୧ Hello ୨୧**
-
-<br/>
-
-<a href="https://github.com/Monalisaalvess">
-<img src="https://img.shields.io/badge/GitHub-242424?style=for-the-badge&logo=github&logoColor=F4B6C2"/>
+<a href="https://www.linkedin.com/in/[seu-usuario]">
+<img src="https://img.shields.io/badge/LinkedIn-242424?style=for-the-badge&logo=linkedin&logoColor=F4B6C2"/>
 </a>
-<a href="mailto:monalisaoliveiraalves123@gmail.com">
+<a href="mailto:[email-profissional]">
 <img src="https://img.shields.io/badge/Email-242424?style=for-the-badge&logo=gmail&logoColor=F4B6C2"/>
 </a>
 
@@ -19,89 +15,51 @@
 
 ---
 
-## ♡ About me
+## About
 
-**Full Stack Developer** focused on building web applications, developing backend solutions, and creating clean, functional, and well-structured software.
+I build web applications end to end: REST APIs in Node.js and TypeScript, relational data models, and React interfaces that consume them.
 
-Working across frontend and backend technologies, with an emphasis on code quality and continuous improvement.
-
-<img src="https://api.iconify.design/lucide/code-2.svg?color=%23C76B8A" width="16"/> Full Stack Developer. <br/>
-<img src="https://api.iconify.design/lucide/server.svg?color=%23C76B8A" width="16"/> Building backend applications and REST APIs with Node.js and TypeScript. <br/>
-<img src="https://api.iconify.design/lucide/layout.svg?color=%23C76B8A" width="16"/> Developing responsive interfaces with React. <br/>
-<img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23C76B8A" width="16"/> Exploring Python, AI Engineering and intelligent systems. <br/>
+I care about readable code, clear separation between layers (routes, services, data access) and projects that another developer can clone and run in a few minutes.
 
 ---
 
-## ✧ Technologies & tools
+## Stack
 
-<div align="center">
-
-**FRONTEND**
-
-<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react&theme=light" />
-
-<br/>
-
-**BACKEND**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,python&theme=light" />
-
-<br/>
-
-**DATABASES**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma&theme=light" />
-
-<br/>
-
-**TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman&theme=light" />
-
-</div>
+| Area | Technologies |
+| :-- | :-- |
+| **Frontend** | React, TypeScript, JavaScript (ES6+), HTML5, CSS3 |
+| **Backend** | Node.js, Express, REST API design |
+| **Data** | PostgreSQL, Prisma ORM |
+| **Tooling** | Git, GitHub, Postman, Figma, VS Code |
+| **Also worked with** | Java, Spring Boot, Python, MySQL, MongoDB |
+| **Currently adding** | Automated testing, Docker, CI with GitHub Actions |
 
 ---
+<!--
+## Selected projects
 
-## ♡ Featured projects
+### [clinica-sistema](https://github.com/Monalisaalvess/clinica-sistema)
+[O que o sistema faz e para quem: ex. gestão de pacientes e agendamentos.]
+[Decisões técnicas: autenticação, modelagem do banco, validação, estrutura de pastas.]
+**Stack:** [Node.js, TypeScript, PostgreSQL, React] · [Live demo](link) · [API docs](link)
 
-Explore my repositories to see my projects, experiments and learning journey.
+### [Backend-CRUD → renomeie para o domínio, ex. tasks-api](https://github.com/Monalisaalvess/Backend-CRUD)
+[O que a API resolve e quais endpoints expõe.]
+**Stack:** [...] · [API docs](link)
 
-<div align="center">
+### [url-shortening-api](https://github.com/Monalisaalvess/url-shortening-api-master)
+Front-end in React integrated with the Clean URI API, with localStorage persistence and a responsive layout.
+**Stack:** React, CSS · [Live demo](link)
 
-<a href="https://github.com/Monalisaalvess?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-C76B8A?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
 
-</div>
-
----
-
-## ⋆ GitHub statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Monalisaalvess&show_icons=true&hide_border=true&bg_color=FFF7FA&title_color=C76B8A&icon_color=E8A0B5&text_color=765565&include_all_commits=true"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Monalisaalvess&layout=compact&hide_border=true&bg_color=FFF7FA&title_color=C76B8A&text_color=765565&langs_count=6"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Monalisaalvess&hide_border=true&background=FFF7FA&ring=C76B8A&fire=E8A0B5&currStreakLabel=C76B8A&sideLabels=765565&dates=9B8491&currStreakNum=765565&sideNums=765565"/>
-
-</div>
-
----
+--- --->
 
 <div align="center">
 
+Open to conversations about full stack roles ·
 <a href="mailto:monalisaoliveiraalves123@gmail.com">
-<img src="https://img.shields.io/badge/GET%20IN%20TOUCH-C76B8A?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-242424?style=for-the-badge&logo=gmail&logoColor=F4B6C2"/>
 </a>
-
-<br/><br/>
-
-**made with ♡ and lots of coffee.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FCE4EC,50:E8A0B5,100:C76B8A&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4B6C2,100:B76E86&height=6&section=footer" width="100%"/>
 
 </div>
